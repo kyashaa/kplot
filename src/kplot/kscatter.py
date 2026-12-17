@@ -8,7 +8,8 @@ It's beta version. We will add the ability to manage common parameters.
 import matplotlib
 import matplotlib.pyplot as plt
 import matplotlib.colors as colors
-from . import pltstyle
+# from . import pltstyle
+from . import style
 
 class scatter3:
     """kplot.scatter3 class

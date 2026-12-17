@@ -1,3 +1,6 @@
-from kplot.kplot import hist
-from kplot.kscatter import scatter3
-from kplot.style import *
+# src/package_name/__init__.py
+
+"""
+Package initialization.
+"""
+from . import style
