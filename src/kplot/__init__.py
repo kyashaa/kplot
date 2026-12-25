@@ -4,3 +4,4 @@
 Package initialization.
 """
 from . import style
+from .plot import layout
